@@ -7,7 +7,7 @@ Developed as part of my undergraduate research at the University of Rhode Island
 
 ## Demo
 
-[Interactive viewer](RAILWAY_URL) for exploring previously collected subreddit data, comparing rankings and viewing word breakdowns, definitions & changes in term usage over time.
+[Interactive r/ooted viewer](https://rooted-viewer-production.up.railway.app/) for exploring previously collected subreddit data, comparing rankings and viewing word breakdowns, definitions & changes in term usage over time. Data collection & analysis run locally, the Railway hosted viewer is read-only.
 
 Requests for additional subreddits/months can be made through GitHub Issues.
 
