@@ -1,0 +1,29 @@
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macos & editor
+.DS_Store
+.vscode/
+
+# external repo
+SemIf-OpenJev/
+
+# collected data
+data/arcticShift/
+
+# external resources
+data/morphyDeriv.tsv
+data/morphyInflect.tsv
+data/specialistDeriv.txt
+data/specialistInflect.txt
+data/morphoLex.xlsx
+data/taxonomy.csv
+data/taxonomyFallback.csv
+
+# generated cache
+data/wiktionary.csv
+# local archive
+Archive.zip
