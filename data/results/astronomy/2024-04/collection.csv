@@ -1,0 +1,2 @@
+collection_id,subreddit,start_date,end_date,settings_json,preprocessing_version
+astronomy_2024-04-01_2024-04-30,astronomy,2024-04-01,2024-04-30,"{""api_fields"":""id,link_id,parent_id,author,body,created_utc,distinguished,score"",""daily_cap"":1500,""end_date"":""2024-04-30"",""fetch_version"":2,""posts_source"":""arctic_shift_api"",""sampling"":""chronological"",""source"":""arctic_shift_api"",""start_date"":""2024-04-01"",""subreddit"":""astronomy""}",1

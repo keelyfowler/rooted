@@ -1,0 +1,2 @@
+collection_id,subreddit,start_date,end_date,settings_json,preprocessing_version
+geopolitics_2026-07-01_2026-07-31,geopolitics,2026-07-01,2026-07-31,"{""api_fields"":""id,link_id,parent_id,author,body,created_utc,distinguished,score"",""daily_cap"":1500,""end_date"":""2026-07-31"",""fetch_version"":2,""posts_source"":""data/arcticShift/geopolitics/bulk/posts.jsonl"",""sampling"":""archive_order"",""source"":""data/arcticShift/geopolitics/bulk/comments.jsonl"",""start_date"":""2026-07-01"",""subreddit"":""geopolitics""}",1
